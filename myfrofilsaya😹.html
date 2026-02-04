@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myprofil-iqbal depok</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #000000, #333333);
+            color: #ffffff;
+            text-align: center;
+            padding: 20px;
+        }
+        .profile-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(0, 0, 0, 0.8);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px #00ff00;
+        }
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 5px solid #00ff00;
+            margin-bottom: 20px;
+        }
+        h1 {
+            color: #00ff00;
+            text-shadow: 0 0 10px #00ff00;
+        }
+        p {
+            font-size: 18px;
+            margin: 10px 0;
+        }
+        button {
+            background: #00ff00;
+            color: #000000;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        button:hover {
+            background: #00cc00;
+        }
+        audio {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-container">
+        <img src="https://images.unsplash.com/photo-1557008075-7f2c5efa4cfd?w=200&h=200&fit=crop&crop=face" alt="Gambar Monyet Iqbal" class="profile-img"> <!-- Gambar monyet dari Unsplash, gratis dan sesuai -->
+        <h1>Iqbal - White Hat Hacker</h1>
+        <p><strong>Nama:</strong> Iqbal</p>
+        <p><strong>Profesi:</strong> White Hat Hacker (Pemburu Bug dan Keamanan Digital)</p>
+        <p><strong>Hobi:</strong> Tidur (Karena hacker sejati butuh istirahat untuk ide-ide brilian!)</p>
+        <p><strong>Tentang Saya:</strong> Saya Iqbal, seorang white hat hacker yang suka mengeksplorasi dunia digital dengan cara yang etis. Saya ahli dalam menemukan celah keamanan dan memperbaikinya. Di waktu luang, saya suka tidur untuk mengisi energi. Profil ini dibuat untuk terlihat keren dan menarik, dengan sentuhan humor dan musik!</p>
+        <button onclick="playSoundtrack()">Clik Me</button>
+        <audio id="soundtrack" controls>
+            <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.wav" type="audio/wav"> <!-- Placeholder sound gratis dari SoundJay. Ganti dengan URL audio yang sesuai dengan lirik "fuck you apa aja lu cari" jika ada. Jika tidak, cari file MP3 di situs seperti Freesound.org atau rekam sendiri. -->
+            Browser Anda tidak mendukung elemen audio.
+        </audio>
+    </div>
+
+    <script>
+        function playSoundtrack() {
+            const audio = document.getElementById('soundtrack');
+            audio.style.display = 'block'; // Munculkan kontrol audio
+            audio.play(); // Putar soundtrack
+        }
+    </script>
+</body>
+</html>
